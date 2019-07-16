@@ -44,22 +44,12 @@ sudo apt install nvidia-cuda-toolkit
 7. compile deformable convolutional
 ~~~
 cd $CenterNet_ROOT/src/lib/models/networks/DCNv2
-~~~
-
-after replacing python with python3 in `make.sh`,
-
-~~~
 ./make.sh
 ~~~
 
 8. compile NMS
 ~~~
 cd $CenterNet_ROOT/src/lib/external
-~~~
-
-after replacing python with python3 in `makefile`,
-
-~~~
 make
 ~~~
 
