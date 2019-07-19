@@ -29,7 +29,7 @@ python3 src/main.py ctdet --exp_id coco_dla --batch_size 32 --master_batch 15 --
 ~~~
 python3 src/test.py ctdet --exp_id coco_dla --keep_res --load_model ./models/ctdet_coco_dla_2x.pth
 ~~~
-### Test Image
+## Test Image
 ~~~
 python3 src/demo.py ctdet --demo ./images/16004479832_a748d55f21_k.jpg --load_model ./models/ctdet_coco_dla_2x.pth
 ~~~
