@@ -17,7 +17,7 @@ python3 setup.py install --user
 2. clone centernet
 ~~~
 CenterNet_ROOT=/path/to/clone/CenterNet
-git clone https://github.com/xingyizhou/CenterNet $CenterNet_ROOT
+git clone https://github.com/seqsense/CenterNet $CenterNet_ROOT
 ~~~
 
 3. install the requirements
