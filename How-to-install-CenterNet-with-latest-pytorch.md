@@ -1,5 +1,10 @@
 # How to install CenterNet with latest pytorch
 
+## Requirement
+- CUDA>=10.x
+
+## Install
+
 1. [optional] Create installation directory
 
     ```
@@ -35,7 +40,7 @@
 1. Clone and build original DCN2
 
     ```
-    cd $CN_HOME/models/networks
+    cd $CN_HOME/src/lib/models/networks
     rm -rf DCNv2
     git clone https://github.com/CharlesShang/DCNv2.git
     cd DCNv2
@@ -48,9 +53,10 @@
     python setup.py build develop
     ```
 
-1. Download coco model  
-Code below is a sample to download *ctdet_coco_dla_2x*.  
-Other models are available [here](https://github.com/xingyizhou/CenterNet/blob/master/readme/MODEL_ZOO.md).
+1. Download coco model
+
+    Code below is a sample to download *ctdet_coco_dla_2x*.  
+    Other models are available [here](https://github.com/xingyizhou/CenterNet/blob/master/readme/MODEL_ZOO.md).
 
     ```
     # ctdet_coco_dla_2x
