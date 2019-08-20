@@ -48,7 +48,7 @@
     python setup.py build develop
     ```
 
-1. Download coco model
+1. Download coco model  
 Code below is a sample to download *ctdet_coco_dla_2x*.  
 Other models are available [here](https://github.com/xingyizhou/CenterNet/blob/master/readme/MODEL_ZOO.md).
 
